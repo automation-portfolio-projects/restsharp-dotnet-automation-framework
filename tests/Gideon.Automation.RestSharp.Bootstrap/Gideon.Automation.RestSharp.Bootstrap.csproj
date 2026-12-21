@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="Autofac" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" />
+    <ProjectReference Include="../../src/Domain/Gideon.Automation.RestSharp.Domain/Gideon.Automation.RestSharp.Domain.csproj" />
+    <ProjectReference Include="../../tests/Gideon.Automation.RestSharp.TestData/Gideon.Automation.RestSharp.TestData.csproj" />
+  </ItemGroup>
+</Project>

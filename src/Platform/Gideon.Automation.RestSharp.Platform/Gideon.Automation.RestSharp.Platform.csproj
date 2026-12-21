@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" />
+    <ProjectReference Include="../../../src/Model/Gideon.Automation.RestSharp.Model.Platform/Gideon.Automation.RestSharp.Model.Platform.csproj" />
+  </ItemGroup>
+</Project>

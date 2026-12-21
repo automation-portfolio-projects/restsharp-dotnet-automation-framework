@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="Bogus" />
+    <ProjectReference Include="../../src/Model/Gideon.Automation.RestSharp.Model.Domain/Gideon.Automation.RestSharp.Model.Domain.csproj" />
+  </ItemGroup>
+</Project>
