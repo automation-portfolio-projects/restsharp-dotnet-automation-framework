@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/Domain/">
+    <Project Path="src/Domain/Gideon.Automation.RestSharp.Domain/Gideon.Automation.RestSharp.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Model/">
+    <Project Path="src/Model/Gideon.Automation.RestSharp.Model.Domain/Gideon.Automation.RestSharp.Model.Domain.csproj" />
+    <Project Path="src/Model/Gideon.Automation.RestSharp.Model.Platform/Gideon.Automation.RestSharp.Model.Platform.csproj" />
+  </Folder>
+  <Folder Name="/Platform/">
+    <Project Path="src/Platform/Gideon.Automation.RestSharp.Platform/Gideon.Automation.RestSharp.Platform.csproj" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="tests/Gideon.Automation.RestSharp.Bootstrap/Gideon.Automation.RestSharp.Bootstrap.csproj" />
+    <Project Path="tests/Gideon.Automation.RestSharp.TestData/Gideon.Automation.RestSharp.TestData.csproj" />
+    <Project Path="tests/Gideon.Automation.RestSharp.Tests/Gideon.Automation.RestSharp.Tests.csproj" />
+  </Folder>
+</Solution>

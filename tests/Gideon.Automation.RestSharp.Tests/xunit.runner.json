@@ -1,0 +1,4 @@
+{
+  "preEnumerateTheories": true,
+  "parallelizeTestCollections": true
+}
